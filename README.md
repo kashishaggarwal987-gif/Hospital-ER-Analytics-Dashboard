@@ -1,151 +1,120 @@
-# 🏥 Hospital Emergency Room Analytics Dashboard | Power BI
+# 🏥 Hospital Emergency Room Analytics | Power BI Capstone Project
 
 ## 📌 Project Overview
 
-The **Hospital Emergency Room Analytics Dashboard** is an interactive Power BI project designed to analyze emergency room operations and patient-related metrics.
+This Power BI Capstone Project analyzes **Hospital Emergency Room (ER) data** to evaluate patient flow, waiting-time performance, admission patterns, demographics, and peak operational periods.
 
-The dashboard provides insights into **patient volume, average waiting time, patient satisfaction, admission status, department referrals, demographics, and ER performance**. It enables users to explore hospital data through monthly and consolidated views and identify patterns that can support better operational decision-making.
+The project transforms raw hospital data into an interactive and insightful Power BI dashboard that helps understand ER performance and identify opportunities for improving patient experience and operational efficiency.
 
 ---
 
 ## 🎯 Project Objectives
 
-The main objectives of this project are to:
-
-* Analyze the total number of patients visiting the emergency room.
-* Monitor average patient waiting time.
-* Evaluate patient satisfaction scores.
-* Analyze admitted and non-admitted patients.
-* Track department referrals.
-* Understand patient demographics by age, gender, and race.
-* Analyze patients seen within the target waiting time.
-* Identify patient-volume patterns across different days and hours.
-* Provide an interactive dashboard for hospital performance monitoring.
+- Analyze overall Emergency Room patient activity
+- Monitor patient admission status
+- Evaluate ER waiting-time performance
+- Measure the percentage of patients seen within the target time
+- Analyze patient distribution by gender
+- Identify high-traffic days and hours
+- Provide detailed patient-level information
+- Generate actionable insights through consolidated reporting
 
 ---
 
-## 📊 Dashboard Views
+## 📊 Dashboard Pages
 
 ### 1️⃣ Monthly View
 
-The **Monthly View** provides a detailed analysis of emergency room performance for the selected month.
+Provides a month-wise analysis of Emergency Room performance and patient activity.
 
-It includes:
-
-* No. of Patients
-* Average Wait Time
-* Patient Satisfaction Score
-* No. of Patients Referred
-* Patient Admission Status
-* Patients by Age Group
-* Patients by Gender
-* Patients by Race
-* Department Referrals
-* Patients Seen Within 30 Minutes
-* Patient Volume by Day & Hour
+Key analysis includes:
+- Patient volume
+- Admission status
+- Waiting-time performance
+- Patients seen within 30 minutes
+- Gender distribution
+- Patient traffic by day and hour
 
 ### 2️⃣ Consolidated View
 
-The **Consolidated View** provides an overall summary of emergency room performance across a selected date range.
+Provides an overall view of ER performance across the selected date range.
 
-It helps users compare major KPIs and identify broader trends in patient visits and hospital operations.
+It helps compare major KPIs and understand broader patterns in hospital emergency room operations.
 
----
+### 3️⃣ Patient Details
 
-## 📈 Key KPIs
+Provides detailed patient-level information for deeper analysis and investigation.
 
-| KPI                                | Purpose                                          |
-| ---------------------------------- | ------------------------------------------------ |
-| 👥 No. of Patients                 | Tracks the total number of ER patients           |
-| ⏳ Average Wait Time                | Measures average patient waiting time            |
-| ⭐ Patient Satisfaction Score       | Evaluates overall patient satisfaction           |
-| 🏥 Patients Referred               | Tracks patients referred to hospital departments |
-| 🚑 Admission Status                | Compares admitted and non-admitted patients      |
-| ⏱️ Patients Seen Within 30 Minutes | Measures ER service timeliness                   |
+This page allows users to explore individual patient records and supporting ER information.
+
+### 4️⃣ Key Takeaways
+
+Summarizes the most important findings and insights identified from the Emergency Room analysis.
 
 ---
 
-## 🔍 Analysis Performed
+## 📈 Key Analysis
 
-The dashboard provides analysis based on:
-
-* Patient admission status
-* Patient age groups
-* Patient gender
-* Patient race
-* Department referrals
-* Waiting time
-* Satisfaction score
-* Day-wise patient visits
-* Hour-wise patient visits
-* Monthly patient trends
-* ER service performance
+- Patient Admission Status
+- ER Patient Volume
+- Waiting-Time Target Performance
+- % of Patients Seen Within 30 Minutes
+- Gender-Based Patient Distribution
+- Patient Visits by Day
+- Patient Visits by Hour
+- Monthly ER Performance
+- Patient-Level Details
 
 ---
 
 ## 🛠️ Tools & Technologies
 
-| Tool             | Purpose                                 |
-| ---------------- | --------------------------------------- |
-| 📊 Power BI      | Dashboard development and visualization |
-| 📐 DAX           | Measures and KPI calculations           |
-| 🔄 Power Query   | Data cleaning and transformation        |
-| 🔗 Data Modeling | Creating relationships between tables   |
-| 📅 Date Table    | Date-based analysis and filtering       |
-
----
-
-## 🔄 Project Workflow
-
-**Requirement Gathering → Data Walkthrough → Data Connection → Data Cleaning → Data Modeling → Data Processing → DAX Calculations → Dashboard Layout → Data Visualization → Insights Generation**
+| Tool | Purpose |
+|------|---------|
+| 📊 Power BI | Dashboard development and visualization |
+| 🔄 Power Query | Data cleaning and transformation |
+| 📐 DAX | KPI and measure calculations |
+| 📈 Data Visualization | Interactive charts and analytical reporting |
 
 ---
 
 ## 💡 Business Value
 
-This dashboard can help hospital management:
+The dashboard can help hospital management:
 
-* Monitor emergency room performance.
-* Identify periods of high patient traffic.
-* Track and improve patient waiting times.
-* Evaluate patient satisfaction.
-* Understand patient demographics.
-* Monitor department referral patterns.
-* Identify operational bottlenecks.
-* Support data-driven healthcare management decisions.
+- Identify peak ER operating periods
+- Monitor patient waiting-time performance
+- Understand patient demographics
+- Evaluate admission patterns
+- Track service-level targets
+- Improve resource planning
+- Support data-driven operational decisions
 
 ---
-
 ---
 
 ## 🚀 Skills Demonstrated
 
-* Power BI Dashboard Development
-* Data Cleaning
-* Power Query
-* Data Modeling
-* DAX
-* KPI Development
-* Data Visualization
-* Healthcare Analytics
-* Business Intelligence
-* Data Analysis
-* Dashboard Design
-* Insight Generation
+- Power BI Dashboard Development
+- Data Cleaning & Transformation
+- DAX Measures
+- KPI Development
+- Healthcare Data Analytics
+- Data Visualization
+- Interactive Reporting
+- Business Intelligence
+- Data Storytelling
 
 ---
 
-## 📌 Conclusion
+## 👩‍💻 About the Project
 
-The **Hospital Emergency Room Analytics Dashboard** demonstrates how Power BI can transform hospital data into meaningful and actionable insights.
+This project was developed as a **Power BI Capstone Project** to demonstrate end-to-end data analytics and business intelligence skills using a real-world healthcare analytics use case.
 
-The project focuses on emergency room efficiency, patient experience, demographic patterns, waiting times, and referral analysis, providing an interactive solution for monitoring hospital performance.
+The focus is not only on creating visualizations but also on converting Emergency Room data into meaningful insights that can support operational decision-making.
 
 ---
 
-## 👩‍💻 Author
+## ⭐ Conclusion
 
-**Kanishka Agarwal**
-
-Aspiring Data Analyst | Power BI | SQL | Python | Excel | Data Analytics
-.
+The Hospital Emergency Room Analytics Dashboard provides a centralized view of ER performance and patient activity. By analyzing waiting times, admissions, demographics, and peak periods, the dashboard helps uncover patterns that can support better patient service and hospital resource management.
