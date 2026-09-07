@@ -113,21 +113,32 @@ This project was developed as a **Power BI Capstone Project** to demonstrate end
 
 The focus is not only on creating visualizations but also on converting Emergency Room data into meaningful insights that can support operational decision-making.
 
----
 
-## 🔗 Connect With Me
-
-**Portfolio:** [Kanishka Agarwal](https://kanishka-agarwal-data-analyst-portfolio.ai.studio)
-
-**LinkedIn:** [Kanishka Agarwal](https://www.linkedin.com/in/kanishka-agarwal-485499333/)
-
-**GitHub:** [kashishaggarwal987-gif](https://github.com/kashishaggarwal987-gif)
-
-**Email:** [kashishaggarwal987@gmail.com](mailto:kashishaggarwal987@gmail.com)
-
----
----
 
 ## ⭐ Conclusion
 
 The Hospital Emergency Room Analytics Dashboard provides a centralized view of ER performance and patient activity. By analyzing waiting times, admissions, demographics, and peak periods, the dashboard helps uncover patterns that can support better patient service and hospital resource management.
+
+---
+
+---
+
+## 🔗 Connect With Me
+
+<p align="center">
+  <a href="https://kanishka-agarwal-data-analyst-portfolio.ai.studio"><b>Portfolio</b></a>
+  &nbsp; • &nbsp;
+  <a href="https://www.linkedin.com/in/kanishka-agarwal-485499333/"><b>LinkedIn</b></a>
+  &nbsp; • &nbsp;
+  <a href="https://github.com/kashishaggarwal987-gif"><b>GitHub</b></a>
+  &nbsp; • &nbsp;
+  <a href="mailto:kashishaggarwal987@gmail.com"><b>Email</b></a>
+</p>
+
+<p align="center">
+  <i>Turning data into meaningful insights and better business decisions.</i>
+</p>
+
+---
+---
+---
