@@ -115,6 +115,19 @@ The focus is not only on creating visualizations but also on converting Emergenc
 
 ---
 
+## 🔗 Connect With Me
+
+**Portfolio:** [Kanishka Agarwal](https://kanishka-agarwal-data-analyst-portfolio.ai.studio)
+
+**LinkedIn:** [Kanishka Agarwal](https://www.linkedin.com/in/kanishka-agarwal-485499333/)
+
+**GitHub:** [kashishaggarwal987-gif](https://github.com/kashishaggarwal987-gif)
+
+**Email:** [kashishaggarwal987@gmail.com](mailto:kashishaggarwal987@gmail.com)
+
+---
+---
+
 ## ⭐ Conclusion
 
 The Hospital Emergency Room Analytics Dashboard provides a centralized view of ER performance and patient activity. By analyzing waiting times, admissions, demographics, and peak periods, the dashboard helps uncover patterns that can support better patient service and hospital resource management.
